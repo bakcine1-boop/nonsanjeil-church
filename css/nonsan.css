@@ -1,0 +1,194 @@
+/* 논산제일성결교회 소개 헌정 페이지 (시안) · 고유 디자인: 나무결과 열일곱 (2026-12-18)
+   나무: 1934 논산목재 이상숙 집사 가정에서 창립 / 열일곱: 남 2, 여 15명의 첫 예배 / 36년: 김은덕 전도사 시무 1935~1971 */
+@font-face{font-family:"Maru";font-weight:300;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2) format("woff2")}
+@font-face{font-family:"Maru";font-weight:400;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2) format("woff2")}
+@font-face{font-family:"Maru";font-weight:600;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2) format("woff2")}
+:root{
+  --paper:#F5F1E8; --paper-2:#ECE5D7; --paper-3:#DDD3C0;
+  --ink:#1D1B16; --ink-2:#3E3A31; --muted:#6E675A; --faint:#A39A88;
+  --pine:#16211B; --pine-2:#1E2C24; --on-pine:#ECE8DE; --on-pine-2:#A7AE9F;
+  --amber:#A8772B; --amber-2:#D9B477; --moss:#4E6A57;
+  --line:rgba(29,27,22,.14); --line-p:rgba(236,232,222,.16);
+  --serif:"Maru","Noto Serif KR",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;
+  --wrap:1200px; --gut:clamp(20px,5vw,56px); --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.8;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.serif{font-family:var(--serif)}
+.nw{white-space:nowrap}
+
+/* 나무결: 아주 옅은 세로 결 */
+.grain{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 7px),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 23px),repeating-linear-gradient(88deg,rgba(217,180,119,.035) 0 1px,transparent 1px 61px)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;color:var(--on-pine);transition:background .4s,color .4s,box-shadow .4s}
+.nav-in{max-width:1400px;margin:0 auto;padding:0 var(--gut);height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.03em;white-space:nowrap}
+.brand .mark{display:grid;grid-template-columns:repeat(6,4px);gap:3px}
+.brand .mark i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.45}
+.brand .mark i.m{opacity:1;background:var(--amber-2)}
+.brand em{font-style:normal;font-weight:400;font-size:13px;opacity:.7;padding-left:12px;border-left:1px solid currentColor}
+.nav ul{display:flex;gap:24px;list-style:none;font-size:14.5px}
+.nav ul a{opacity:.85;border-bottom:1px solid transparent;padding:5px 0}
+.nav ul a:hover{opacity:1;border-color:currentColor}
+.nav.solid{background:rgba(245,241,232,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav.solid .brand .mark i.m{background:var(--amber)}
+
+/* hero: 사진 없이 나무결 + 글자 */
+.hero{position:relative;min-height:100svh;background:var(--pine);color:var(--on-pine);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 85% 10%,rgba(168,119,43,.22),transparent 60%),radial-gradient(90% 70% at 0% 100%,rgba(78,106,87,.35),transparent 60%)}
+.hero .year{position:absolute;right:calc(var(--gut) - .06em);top:clamp(70px,10vh,120px);font-family:var(--serif);font-weight:300;font-size:clamp(120px,22vw,340px);line-height:.9;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(217,180,119,.35);z-index:-1;user-select:none}
+.hero-in{max-width:1400px;width:100%;margin:0 auto;padding:0 var(--gut) clamp(36px,7vh,70px)}
+.kicker{display:flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.16em;color:var(--amber);font-weight:500}
+.kicker::before{content:"";width:24px;height:1px;background:currentColor}
+.hero .kicker{color:var(--amber-2)}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,6.4vw,98px);line-height:1.2;letter-spacing:-.02em;margin:22px 0 0}
+.hero h1 b{font-weight:400;color:var(--amber-2)}
+.seventeen{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:clamp(28px,5vh,48px)}
+.seventeen .dots{display:flex;gap:7px}
+.seventeen .dots i{width:11px;height:11px;border-radius:50%;border:1px solid var(--amber-2)}
+.seventeen .dots i.f{background:var(--amber-2)}
+.seventeen span{font-size:13px;color:var(--on-pine-2);letter-spacing:.02em}
+.hero-foot{margin-top:28px;padding-top:22px;border-top:1px solid var(--line-p);display:grid;grid-template-columns:auto 1fr;gap:40px}
+.hero-foot .date{font-family:var(--serif);font-size:clamp(19px,1.8vw,24px);font-weight:300;white-space:nowrap}
+.hero-foot p{font-size:15.5px;color:rgba(236,232,222,.8);max-width:38em}
+
+/* sections */
+.sec{padding:clamp(92px,12vw,156px) 0;position:relative}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.9vw,50px);line-height:1.35;letter-spacing:-.012em;margin:20px 0 24px}
+.lead{font-size:18px;color:var(--ink-2);max-width:40em}
+.dark{background:var(--pine);color:var(--on-pine)}
+.dark .lead{color:var(--on-pine-2)}
+.dark .kicker{color:var(--amber-2)}
+.src{margin-top:40px;font-size:12.5px;color:var(--muted)}
+.dark .src{color:var(--on-pine-2)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* 인사 */
+.greet .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,96px);align-items:start}
+.greet blockquote{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);line-height:1.55;font-weight:400;margin:26px 0 14px}
+.greet cite{font-style:normal;font-size:13.5px;color:var(--muted)}
+.greet .body p{margin-top:18px;color:var(--ink-2)}
+.vision{list-style:none;border-top:1px solid var(--ink)}
+.vision li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:20px}
+.vision li span{font-family:var(--sans);font-size:12px;color:var(--amber);padding-top:7px;letter-spacing:.08em}
+
+/* 말씀: 쇼츠 시안 자리 */
+.word .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.phones{display:flex;gap:18px;justify-content:center}
+.phone{width:min(210px,40vw);aspect-ratio:9/16;border-radius:22px;background:#0d130f;border:1px solid var(--line-p);overflow:hidden;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.phone img{position:absolute;left:0;right:0;top:22%;width:100%;aspect-ratio:16/9;object-fit:cover}
+.phone .cap{position:absolute;left:14px;right:14px;top:9%;font-family:var(--serif);font-size:15px;line-height:1.45;color:#fff}
+.phone .sub{position:absolute;left:14px;right:14px;bottom:13%;font-size:12.5px;line-height:1.5;color:#fff;background:rgba(0,0,0,.35);padding:6px 8px;border-left:2px solid var(--amber-2)}
+.phone .tag{position:absolute;left:14px;bottom:5%;font-size:10.5px;letter-spacing:.14em;color:var(--amber-2)}
+.phone.b{transform:translateY(36px)}
+.diag{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-p);margin-top:34px}
+.diag div{padding:20px 16px 4px 0}
+.diag b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(38px,4vw,56px);line-height:1;color:var(--amber-2)}
+.diag span{display:block;margin-top:10px;font-size:13.5px;color:var(--on-pine-2)}
+.note{margin-top:26px;font-size:13px;color:var(--on-pine-2);border-left:2px solid var(--amber-2);padding:2px 0 2px 14px}
+
+/* 92년 */
+.story-list{margin-top:56px;border-top:1px solid var(--ink)}
+.era{display:grid;grid-template-columns:170px 1fr 1.2fr;gap:clamp(20px,4vw,56px);padding:34px 0;border-bottom:1px solid var(--line)}
+.era .y{font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.4vw,46px);line-height:1;letter-spacing:-.02em}
+.era .y small{display:block;font-size:13px;color:var(--amber);letter-spacing:.06em;margin-top:10px;font-family:var(--sans)}
+.era h3{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.45}
+.era p{color:var(--ink-2);font-size:16px}
+.era.mark-it{background:linear-gradient(90deg,rgba(168,119,43,.08),transparent 70%)}
+
+/* 36년의 자 (김은덕 전도사) */
+.ruler-sec{background:var(--paper-2)}
+.ruler-sec .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:end}
+.ruler{position:relative;margin-top:64px;height:150px}
+.ruler .bar{position:absolute;left:0;right:0;top:56px;height:2px;background:var(--ink)}
+.ruler .ticks{position:absolute;left:0;right:0;top:46px;height:22px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px calc(100%/36))}
+.ruler .ev{position:absolute;top:-4px;line-height:1.45;transform:translateX(-50%);font-size:12.5px;text-align:center;white-space:nowrap;color:var(--ink-2)}
+.ruler .ev b{display:block;font-family:var(--serif);font-weight:400;font-size:15px;color:var(--ink)}
+.ruler .ev.low{top:80px}
+.ruler .ev::after{content:"";position:absolute;left:50%;width:1px;background:var(--amber)}
+.ruler .ev:not(.low)::after{top:40px;height:16px}
+.ruler .ev.low::after{top:-22px;height:22px}
+.ruler .ends{position:absolute;left:0;right:0;top:120px;display:flex;justify-content:space-between;font-family:var(--serif);font-size:13px;color:var(--muted)}
+.big36{font-family:var(--serif);font-weight:300;font-size:clamp(90px,12vw,170px);line-height:.85;letter-spacing:-.05em;color:var(--amber)}
+.big36 small{font-size:.22em;letter-spacing:0;color:var(--ink-2);margin-left:6px}
+
+/* 심은 교회 */
+.plant{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line-p);margin-top:50px}
+.plant div{padding:24px 18px 10px 22px;border-right:1px solid var(--line-p)}
+.plant div:first-child{padding-left:0}
+.plant div:last-child{border-right:0}
+.plant b{font-family:var(--serif);font-weight:300;font-size:34px;color:var(--amber-2);display:block;line-height:1}
+.plant h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-top:14px}
+.plant p{font-size:13.5px;color:var(--on-pine-2);margin-top:6px}
+.nations{margin-top:56px;display:flex;flex-wrap:wrap;gap:8px}
+.nations span{font-size:13.5px;padding:6px 14px;border:1px solid var(--line-p);border-radius:30px;color:var(--on-pine)}
+
+/* 예배 */
+.worship .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:start}
+.worship figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:10px}
+table{width:100%;border-collapse:collapse;margin-top:30px}
+th,td{text-align:left;padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;vertical-align:top}
+th{font-family:var(--serif);font-weight:400;width:40%}
+td.t{width:26%;color:var(--ink-2)}
+td.p{color:var(--muted);font-size:14px}
+
+/* 영상 */
+.media .list{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
+.media a img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:opacity .3s}
+.media a:hover img{opacity:.85}
+.media a p{margin-top:12px;font-size:15px;line-height:1.5}
+.media a small{display:block;color:var(--on-pine-2);font-size:12.5px;margin-top:4px}
+
+/* 100주년 */
+.next{text-align:center;background:var(--paper)}
+.count{display:flex;justify-content:center;gap:clamp(18px,4vw,56px);margin-top:44px}
+.count div b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(46px,7vw,96px);line-height:1;letter-spacing:-.03em}
+.count div span{font-size:13px;color:var(--muted);letter-spacing:.12em}
+.next .lead{margin:0 auto}
+.next .kicker{justify-content:center}
+.next .kicker::after{content:"";width:24px;height:1px;background:currentColor}
+
+/* 오시는 길 + 맺음 */
+.visit{background:var(--pine);color:var(--on-pine);padding:clamp(80px,10vw,130px) 0 60px}
+.visit .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.visit h2{font-family:var(--serif);font-weight:300;font-size:clamp(30px,4vw,52px);line-height:1.35}
+.visit dl{display:grid;grid-template-columns:90px 1fr;gap:10px 16px;font-size:15px}
+.visit dt{color:var(--amber-2)}
+.draft{margin-top:70px;padding-top:24px;border-top:1px solid var(--line-p);font-size:12.5px;color:var(--on-pine-2);line-height:1.7}
+
+@media (max-width:1023px){
+  .nav ul{display:none}
+  .greet .grid,.word .grid,.ruler-sec .grid,.worship .grid,.visit .grid{grid-template-columns:minmax(0,1fr)}
+  .era{grid-template-columns:1fr;gap:10px}
+  .media .list{grid-template-columns:1fr 1fr}
+  .plant{grid-template-columns:1fr 1fr}
+  .plant div:nth-child(2){border-right:0}
+  .plant div:nth-child(3){padding-left:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .brand em{display:none}
+  .hero h1{font-size:clamp(34px,10vw,44px)}
+  .hero .year{font-size:42vw;top:90px}
+  .hero-foot{grid-template-columns:1fr;gap:10px}
+  .media .list{grid-template-columns:1fr}
+  .diag{grid-template-columns:1fr 1fr 1fr}
+  .diag b{font-size:32px}
+  .phones{gap:12px}
+  .phone{width:calc((100vw - 2*var(--gut) - 12px)/2);border-radius:18px}
+  .phone .cap{font-size:14px}.phone .sub{font-size:11.5px}
+  .ruler .ev{font-size:11px}.ruler .ev b{font-size:13px}
+  .ruler .hide-m{display:none}
+  .worship figure img{aspect-ratio:4/3}
+  th{width:auto}
+}
