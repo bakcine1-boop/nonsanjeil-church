@@ -237,3 +237,63 @@ td.p{color:var(--muted);font-size:14px}
 .cts-card .go{display:inline-block;margin-top:18px;font-size:13.5px;color:var(--amber-2);letter-spacing:.04em}
 @media (max-width:1023px){.cts-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.pastor{grid-template-columns:140px 1fr;gap:16px}.pastor figcaption b{font-size:19px}}
+
+/* ===== 3차 보강 2026-12-18: 예배당 · 목자들 · 열두 달 · 섬김 사진 · 아이들과 퀴즈 ===== */
+.ns-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.ns-head .h2{margin-bottom:0}.ns-head .lead{margin:0}
+.ns-house{background:var(--paper-2)}
+.ns-houses{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);margin-bottom:clamp(36px,5vw,56px)}
+.ns-houses li{padding:20px 18px 6px 0;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.ns-houses li+li{padding-left:18px}
+.ns-houses li:last-child{border-right:0}
+.ns-houses b{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--amber);line-height:1}
+.ns-houses span{font-family:var(--serif);font-size:17px;color:var(--ink)}
+.ns-houses em{font-style:normal;font-size:13.5px;color:var(--muted);line-height:1.55}
+.ns-houses li.now b{color:var(--pine)}
+.ns-bldg{display:grid;grid-template-columns:1.3fr 1fr .62fr;gap:12px;align-items:start}
+.ns-bldg figure{margin:0}
+.ns-bldg img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.8) contrast(1.03)}
+.ns-bldg .w img{aspect-ratio:4/3;object-position:50% 0}
+.ns-bldg .t img{aspect-ratio:3/4.3}
+.ns-bldg figcaption,.ns-cal figcaption,.ns-serve figcaption,.ns-kph figcaption,.ns-wide figcaption,.ns-ledger figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.5}
+.ns-shep{background:var(--paper)}
+.ns-ledger{display:grid;grid-template-columns:1fr 1fr minmax(0,.62fr);gap:0 clamp(24px,4vw,56px);align-items:start}
+.ns-ledger ol{list-style:none;border-top:1px solid var(--ink)}
+.ns-ledger li{display:grid;grid-template-columns:64px 1fr;gap:2px 14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.ns-ledger li b{grid-row:1/3;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--amber)}
+.ns-ledger li span{font-family:var(--serif);font-size:18px}
+.ns-ledger li em{font-style:normal;font-size:13.5px;color:var(--muted)}
+.ns-ledger li.now span{font-weight:600}
+.ns-ledger figure{margin:0}
+.ns-ledger figure img{width:100%;filter:saturate(.8)}
+.ns-seasons{background:var(--paper-2)}
+.ns-cal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 14px}
+.ns-cal figure{margin:0;position:relative}
+.ns-cal img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.78) contrast(1.03)}
+.ns-cal .mo{display:block;font-family:var(--serif);font-size:15px;color:var(--amber);border-top:1px solid var(--ink);padding-top:8px;margin-bottom:10px;letter-spacing:.04em}
+.ns-wide{margin:clamp(36px,5vw,56px) 0 0}
+.ns-wide img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 88%;filter:saturate(.8)}
+.ns-wide figcaption b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--amber);margin-right:12px}
+.ns-serve{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:36px 0 8px}
+.ns-serve figure{margin:0}
+.ns-serve img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.75)}
+#mission .ns-serve figcaption{color:var(--on-pine-2)}
+.ns-kids{background:var(--paper)}
+.ns-kph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ns-kph figure{margin:0}.ns-kph img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(.8)}
+.quiz{margin-top:clamp(40px,5vw,64px);background:var(--pine);color:var(--on-pine);padding:clamp(28px,4vw,48px);position:relative}
+.quiz::before{content:"";position:absolute;left:0;top:0;width:6px;height:100%;background:linear-gradient(180deg,var(--amber-2),rgba(217,180,119,0))}
+.qz-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line-p);padding-bottom:14px;margin-bottom:22px}
+.qz-k{font-size:13px;letter-spacing:.18em;color:var(--amber-2)}
+.qz-n{font-family:var(--serif);font-size:18px;color:var(--on-pine-2)}
+.qz-q{font-family:var(--serif);font-size:clamp(21px,2.2vw,28px);line-height:1.45;margin-bottom:22px;max-width:30em}
+.qz-opts{display:flex;flex-wrap:wrap;gap:10px}
+.qz-opts button{font:inherit;cursor:pointer;background:none;border:1px solid var(--line-p);padding:12px 20px;font-size:16px;color:var(--on-pine)}
+.qz-opts button:hover:not(:disabled){border-color:var(--amber-2)}
+.qz-opts button.ok{background:rgba(217,180,119,.18);border-color:var(--amber-2)}
+.qz-opts button.no{opacity:.55;text-decoration:line-through}
+.qz-e{margin-top:18px;font-size:15.5px;color:var(--on-pine-2);max-width:40em}
+.qz-next{font:inherit;cursor:pointer;background:none;border:0;margin-top:18px;font-size:14.5px;letter-spacing:.08em;color:var(--amber-2);border-bottom:1px solid var(--amber-2);padding-bottom:2px}
+.qz-foot{margin-top:26px;font-size:12.5px;color:#8E9A8F}
+@media (max-width:1080px){.ns-head{grid-template-columns:1fr;gap:16px}.ns-houses{grid-template-columns:repeat(3,1fr)}.ns-houses li:nth-child(3){border-right:0}.ns-houses li:nth-child(4){padding-left:0}.ns-ledger{grid-template-columns:1fr 1fr}.ns-ledger figure{grid-column:1/-1;max-width:320px;margin-top:24px}.ns-cal{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.ns-houses{grid-template-columns:1fr}.ns-houses li{border-right:0;border-bottom:1px solid var(--line);padding:14px 0!important}.ns-bldg{grid-template-columns:1fr 1fr}.ns-bldg .w{grid-column:1/-1}.ns-bldg .t img{aspect-ratio:3/4}.ns-ledger{grid-template-columns:1fr}.ns-ledger ol+ol{border-top:0}.ns-serve{grid-template-columns:1fr 1fr}.ns-kph{grid-template-columns:1fr}.ns-wide img{aspect-ratio:4/3}.qz-opts button{width:100%;text-align:left}}
