@@ -1,12 +1,14 @@
 /* 논산제일성결교회 소개 헌정 페이지 (시안) · 고유 디자인: 나무결과 열일곱 (2026-12-18)
    나무: 1934 논산목재 이상숙 집사 가정에서 창립 / 열일곱: 남 2, 여 15명의 첫 예배 / 36년: 김은덕 전도사 시무 1935~1971 */
+@font-face{font-family:"SunBatang";src:url("../fonts/SunBatang-Light.woff2") format("woff2");font-weight:100 350;font-style:normal;font-display:swap}
+@font-face{font-family:"SunBatang";src:url("../fonts/SunBatang-Medium.woff2") format("woff2");font-weight:351 900;font-style:normal;font-display:swap}
 :root{
   --paper:#F5F1E8; --paper-2:#ECE5D7; --paper-3:#DDD3C0;
   --ink:#1D1B16; --ink-2:#3E3A31; --muted:#6E675A; --faint:#A39A88;
   --pine:#16211B; --pine-2:#1E2C24; --on-pine:#ECE8DE; --on-pine-2:#A7AE9F;
   --amber:#A8772B; --amber-2:#D9B477; --moss:#4E6A57;
   --line:rgba(29,27,22,.14); --line-p:rgba(236,232,222,.16);
-  --serif:"Hahmlet","Nanum Myeongjo",serif;
+  --serif:"SunBatang","Nanum Myeongjo",serif;
   --sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif;
   --wrap:1200px; --gut:clamp(20px,5vw,56px); --ease:cubic-bezier(.2,.7,.1,1);
 }
@@ -297,3 +299,73 @@ td.p{color:var(--muted);font-size:14px}
 .qz-foot{margin-top:26px;font-size:12.5px;color:#8E9A8F}
 @media (max-width:1080px){.ns-head{grid-template-columns:1fr;gap:16px}.ns-houses{grid-template-columns:repeat(3,1fr)}.ns-houses li:nth-child(3){border-right:0}.ns-houses li:nth-child(4){padding-left:0}.ns-ledger{grid-template-columns:1fr 1fr}.ns-ledger figure{grid-column:1/-1;max-width:320px;margin-top:24px}.ns-cal{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.ns-houses{grid-template-columns:1fr}.ns-houses li{border-right:0;border-bottom:1px solid var(--line);padding:14px 0!important}.ns-bldg{grid-template-columns:1fr 1fr}.ns-bldg .w{grid-column:1/-1}.ns-bldg .t img{aspect-ratio:3/4}.ns-ledger{grid-template-columns:1fr}.ns-ledger ol+ol{border-top:0}.ns-serve{grid-template-columns:1fr 1fr}.ns-kph{grid-template-columns:1fr}.ns-wide img{aspect-ratio:4/3}.qz-opts button{width:100%;text-align:left}}
+
+/* ===== 5차 (2026-12-19): 순바탕, 사진 톤 통일, 담임 사진 크기, 글자 표지, 짝 맞추기, 맺음 ===== */
+h1,h2,h3,h4,.h2,blockquote{font-synthesis:none}
+.ns-bldg img,.ns-cal img,.ns-ledger figure img,.ns-serve img,.ns-kph img,.ns-wide img,.mosaic img,.pastor img,.cts-still img,.media a img,.nx-grid img{filter:none}
+.brand em{font-style:normal}
+/* 담임 사진: 원본 410px 안에서 크게 */
+.greet .side{display:flex;flex-direction:column;gap:36px}
+.pastor{display:block;max-width:380px}
+.pastor img{width:100%;max-width:380px;aspect-ratio:410/486}
+.pastor figcaption{margin-top:14px}
+/* 섬김 사진 두 장 */
+.ns-serve{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}
+/* 모자이크 6칸 */
+.mosaic .m4,.mosaic .m5,.mosaic .m6{grid-column:span 4}
+.mosaic .m4 img,.mosaic .m5 img,.mosaic .m6 img{aspect-ratio:3/2}
+/* 교회력 3열 */
+.ns-cal{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* 글자 표지 (자막 박힌 썸네일 대신) */
+.tcover{aspect-ratio:16/9;width:100%;background:linear-gradient(160deg,#1f2d25,#121a15);border:1px solid rgba(217,180,119,.35);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:7% 8%;color:var(--on-pine);position:relative;overflow:hidden}
+.tcover::after{content:"";position:absolute;right:7%;top:12%;width:1px;height:76%;background:rgba(217,180,119,.35)}
+.tcover span{font-size:12.5px;letter-spacing:.16em;color:var(--amber-2)}
+.tcover b{font-family:var(--serif);font-weight:300;font-size:clamp(64px,7vw,104px);line-height:1;color:var(--amber-2);margin:10px 0 6px;letter-spacing:-.02em}
+.tcover em{font-style:normal;font-family:var(--serif);font-size:clamp(18px,1.7vw,22px)}
+.tcover small{font-size:12.5px;color:var(--on-pine-2);margin-top:8px}
+.tcover.sm b.t{font-size:clamp(22px,2.1vw,28px);line-height:1.4;color:var(--on-pine);font-weight:400;margin-top:12px}
+.media .tcover{transition:border-color .3s}.media a:hover .tcover{border-color:var(--amber-2)}
+.media .src{margin-top:26px;color:var(--on-pine-2)}
+/* 연혁 짝 맞추기 (종이 카드, 어두운 상자 아님) */
+.pair{margin-top:clamp(40px,5vw,64px);border-top:2px solid var(--ink);padding-top:22px}
+.pr-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.pr-k{font-family:var(--serif);font-size:clamp(21px,2vw,26px)}
+.pr-n{font-family:var(--serif);font-size:18px;color:var(--amber)}
+.pr-how{margin:6px 0 22px;font-size:15px;color:var(--muted)}
+.pr-board{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:start}
+.pr-ev,.pr-yr{list-style:none;display:grid;gap:10px}
+.pr-card{font:inherit;text-align:left;width:100%;cursor:pointer;background:var(--paper-2);border:1px solid var(--line);padding:14px 18px;color:var(--ink);transition:border-color .2s,background .2s}
+.pr-card:hover{border-color:var(--amber)}
+.pr-card.on{border-color:var(--amber);background:#efe3c9}
+.pr-card .pr-t{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.5}
+.pr-card .pr-t b{font-weight:500;color:var(--amber);margin-right:10px}
+.pr-card .pr-e{display:none;font-size:14px;color:var(--muted);margin-top:4px;line-height:1.55}
+.pr-card.ok{background:transparent;border-color:var(--line);cursor:default}
+.pr-card.ok .pr-e{display:block}
+.pr-year{font:inherit;width:100%;cursor:pointer;background:none;border:1px solid var(--ink);padding:12px 0;font-family:var(--serif);font-size:22px;color:var(--ink);transition:background .2s,opacity .2s}
+.pr-year:hover:not(:disabled){background:var(--paper-2)}
+.pr-year.ok{opacity:.32;border-style:dashed;cursor:default}
+.pr-year.no{animation:prno .4s}
+@keyframes prno{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.pr-msg{min-height:1.8em;margin-top:16px;font-size:15px;color:var(--ink-2)}
+.pr-again{font:inherit;cursor:pointer;background:none;border:0;border-bottom:1px solid var(--amber);color:var(--amber);font-size:14.5px;padding-bottom:2px;margin-top:6px}
+.pr-again[hidden]{display:none}
+/* 맺음: 맥추의 강단 */
+.next{text-align:left}
+.nx-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,96px);align-items:center}
+.next .kicker{justify-content:flex-start}.next .kicker::after{display:none}
+.next .lead{margin:0}
+.nx-line{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--serif);font-size:clamp(18px,1.6vw,21px);color:var(--amber)}
+.nx-grid figure{margin:0;max-width:400px;justify-self:end}
+.nx-grid img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.nx-grid figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.visit dl{grid-template-columns:90px minmax(0,1fr)}
+@media (max-width:1023px){.ns-cal{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaic .m4,.mosaic .m5,.mosaic .m6{grid-column:span 6}}
+@media (max-width:820px){.mosaic .m4,.mosaic .m5{grid-column:span 1}.mosaic .m6{grid-column:1/-1}.mosaic .m4 img,.mosaic .m5 img,.mosaic .m6 img{aspect-ratio:4/3}.nx-grid{grid-template-columns:1fr}.nx-grid figure{justify-self:start;max-width:340px}}
+@media (max-width:640px){.pastor{max-width:100%}.pastor img{max-width:340px}.pr-board{grid-template-columns:minmax(0,1fr) 92px;gap:10px}.pr-card{padding:12px 13px}.pr-card .pr-t{font-size:16px}.pr-year{font-size:18px;padding:10px 0}.ns-serve{grid-template-columns:1fr}.ns-cal{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.mosaic .m4,.mosaic .m5,.mosaic .m6{grid-column:auto}}
+
+.media a img,.nx-grid img,.cts-still img{height:auto}
+.nx-grid img{aspect-ratio:3/4;object-position:50% 30%}
+.pr-n{white-space:nowrap}
+@media (max-width:640px){.brand em{display:inline;font-size:11px;padding-left:8px;margin-left:0}.brand em .yr{display:none}}
